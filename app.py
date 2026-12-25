@@ -87,6 +87,12 @@ with st.sidebar:
 
 
 # Audio input
+st.info(
+    "Public demo: Use short, non-sensitive audio recordings. "
+    "Audio is processed on the hosting server. "
+    "Temporary audio files are deleted after processing. "
+    "Do not upload confidential or personal recordings."
+)
 st.subheader("🎧 Audio Input")
 
 input_method = st.radio(

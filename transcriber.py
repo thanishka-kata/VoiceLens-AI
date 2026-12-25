@@ -1,5 +1,6 @@
 
 from faster_whisper import WhisperModel
+import av
 
 
 def load_model():
@@ -17,7 +18,18 @@ def transcribe_audio(
     language=None,
     vocabulary=""
 ):
+    with av.open(audio_path) as container:
+        duration = container.duration
 
+        if duration is None:
+            raise ValueError(
+                "Unable to determine audio duration."
+            )
+
+        if duration / av.time_base > 60:
+            raise ValueError(
+                "Please use audio shorter than 60 seconds."
+            ) 
     segments, info = model.transcribe(
         audio_path,
         language=language,
