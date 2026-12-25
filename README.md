@@ -1,6 +1,8 @@
 
 # 🎙️ VoiceLens AI
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://voicelens-ai-thanishka.streamlit.app/)
+
 AI-powered speech transcription, text summarization and audio analytics application built using Python, Faster-Whisper and Streamlit.
 
 ![Python](https://img.shields.io/badge/Python-3.13-blue)
